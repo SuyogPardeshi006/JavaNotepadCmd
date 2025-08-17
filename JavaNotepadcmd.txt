@@ -1,0 +1,3 @@
+Save file with extension .java on Notepad
+javac filename.java
+java filename
